@@ -166,7 +166,7 @@ const products = [
     category: "Tractors",
     brand: "Kubota",
     image: "img/L4228.png",
-    desc: "BEST PARTNERED WITH THIS IMPLEMENTS --RH241 - ROTARY HARROW, SX135 - ROTARY SLASHER, DH226E-DISC Harrow, MS360-Maize (Corn Seeder), DH225E-Disc Harrow, DP224E-HP2-Disc Plow ",
+    desc: "BEST PARTNERED WITH THIS IMPLEMENTS --RH241 - Rotary Harrow, SX135 - Rotary Slasher, DH226E-DISC Harrow, MS360-Maize (Corn Seeder), DH225E-Disc Harrow, DP224E-HP2-Disc Plow ",
     specs: {
       "Drive System": [
         "Drive Type | 4WD"
